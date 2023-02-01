@@ -1,3 +1,5 @@
+
+***
 01.02 01:14:16 [Multicraft] Loading server properties
 01.02 01:14:16 [Multicraft] Starting server!
 01.02 01:14:16 [Multicraft] Loaded config for "(Fabric) Better MC - BMC1 (1.19.2 - v14)"
